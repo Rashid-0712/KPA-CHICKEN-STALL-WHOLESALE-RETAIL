@@ -1,0 +1,1 @@
+console.log("Welcome to KPA Chicken Stall Website!");
